@@ -1,0 +1,30 @@
+# Environment & Secret Files
+.env
+.env.*
+*.env
+
+# Media & Uploads
+assets/photos/*
+!assets/photos/rose*
+!assets/photos/lily*
+*.jpeg
+*.jpg
+
+# Dependencies & Package Managers
+node_modules/
+.pnpm-store/
+.yarn/
+*.log
+
+# Build & Cache Outputs
+dist/
+build/
+out/
+.cache/
+
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
